@@ -27,7 +27,7 @@
 
 ### About me
 
-I'm Ahmed Musleh (a.k.a. Torch). I play CTFs, build small tools, and break web challenges to learn how systems fail.
+I'm Ahmed Musleh (a.k.a. Torch). A 16y old Security Researcher. I play CTFs, build small tools, and break web challenges to learn how systems fail, and even report new vulnerabilities.
 
 - **CTFs & Security**: Playing with **JordanSec**, mainly focused on web exploitation and OSINT.
 - **Linux & Systems**: Arch and Fedora user. I spend probably too much time tweaking Hyprland configs and poking around system internals.
